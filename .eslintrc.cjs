@@ -14,5 +14,12 @@ module.exports = {
     'react/react-in-jsx-scope': 'off',
     'react/no-unescaped-entities': 'off',
     'react-refresh/only-export-components': 'warn',
+    'no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
   },
+  overrides: [
+    {
+      files: ['server/**/*.js'],
+      env: { node: true, browser: false },
+    },
+  ],
 };
